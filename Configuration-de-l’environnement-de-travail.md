@@ -1,7 +1,3 @@
-Welcome to the I321-AttivonKodjo wiki!
-
-
-
 ## 1. Git
 
 Git est un système de gestion de versions. Il permet de suivre les modifications du code, de travailler avec d'autres développeurs et de publier son travail sur GitHub.
